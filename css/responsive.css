@@ -1,0 +1,457 @@
+/* Mobile-First Responsive Design */
+
+/* Extra Small Devices (320px - 479px) */
+@media (max-width: 479px) {
+    /* Typography */
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.5rem; }
+    h3 { font-size: 1.3rem; }
+    h4 { font-size: 1.1rem; }
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+
+    .page-title {
+        font-size: 2rem;
+    }
+
+    /* Navbar */
+    .navbar-custom {
+        padding: 0.75rem 0;
+    }
+
+    .navbar-custom .brand-icon {
+        width: 35px;
+        height: 35px;
+        font-size: 1rem;
+    }
+
+    .navbar-custom .nav-link {
+        margin: 0.25rem 0;
+        padding: 0.4rem 0.8rem !important;
+        font-size: 0.9rem;
+    }
+
+    /* Buttons */
+    .btn {
+        padding: 0.6rem 1.2rem;
+        font-size: 0.9rem;
+    }
+
+    .btn-lg {
+        padding: 0.7rem 1.5rem;
+        font-size: 0.95rem;
+    }
+
+    /* Hero Section */
+    .hero-title {
+        font-size: 2.2rem;
+    }
+
+    .hero-subtitle {
+        font-size: 0.95rem;
+        line-height: 1.5;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+        padding: 0.8rem 1rem;
+    }
+
+    .typing-container {
+        margin: 1rem 0;
+    }
+
+    /* Forms */
+    .form-control, .form-select {
+        font-size: 16px;
+        padding: 0.7rem 0.9rem;
+    }
+
+    .form-control.form-control-lg {
+        padding: 0.65rem 0.9rem;
+    }
+
+    /* Cards */
+    .skill-card, .project-card, .service-card {
+        padding: 1.5rem;
+    }
+
+    .floating-card {
+        width: 80px;
+        height: 80px;
+        font-size: 0.85rem;
+    }
+
+    .floating-card h3 {
+        font-size: 1.3rem;
+    }
+
+    /* Social Icons */
+    .social-icons {
+        gap: 1rem;
+    }
+
+    .social-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+    }
+
+    /* WhatsApp and Scroll Button */
+    .whatsapp-button {
+        width: 55px;
+        height: 55px;
+        bottom: 20px;
+        right: 20px;
+        font-size: 1.3rem;
+    }
+
+    .scroll-to-top {
+        width: 40px;
+        height: 40px;
+        bottom: 20px;
+        right: 85px;
+        font-size: 1rem;
+    }
+
+    /* Grid Columns */
+    .col-md-6, .col-lg-4, .col-lg-3 {
+        width: 100%;
+    }
+
+    /* Padding & Margins */
+    .py-5 {
+        padding: 2rem 0 !important;
+    }
+
+    .p-5 {
+        padding: 1.5rem !important;
+    }
+
+    .mb-5 {
+        margin-bottom: 2rem;
+    }
+
+    /* Container */
+    .container {
+        padding: 0 1rem;
+    }
+
+    /* Page Header */
+    .page-header {
+        padding: 2rem 0 !important;
+    }
+
+    /* Lead Text */
+    .lead {
+        font-size: 1rem;
+    }
+}
+
+/* Small Devices (480px - 767px) */
+@media (min-width: 480px) and (max-width: 767px) {
+    h1 { font-size: 2.5rem; }
+    h2 { font-size: 2rem; }
+    h3 { font-size: 1.5rem; }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+    .hero-title {
+        font-size: 2.5rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .page-title {
+        font-size: 2.2rem;
+    }
+
+    .navbar-custom .nav-link {
+        font-size: 0.9rem;
+        padding: 0.4rem 0.7rem !important;
+    }
+
+    .btn {
+        padding: 0.7rem 1.5rem;
+    }
+
+    .col-lg-4, .col-lg-3 {
+        width: 50%;
+    }
+
+    .floating-card {
+        width: 100px;
+        height: 100px;
+    }
+
+    .skill-card, .project-card, .service-card {
+        padding: 2rem;
+    }
+
+    .contact-form-container {
+        padding: 2rem;
+    }
+}
+
+/* Medium Devices / Tablets (768px - 1023px) */
+@media (min-width: 768px) and (max-width: 1023px) {
+    h1 { font-size: 3rem; }
+    h2 { font-size: 2.2rem; }
+
+    .hero-title {
+        font-size: 2.8rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+
+    .navbar-custom .nav-link {
+        margin: 0 0.3rem;
+        padding: 0.5rem 0.9rem !important;
+    }
+
+    .page-title {
+        font-size: 2.5rem;
+    }
+
+    .col-lg-4 {
+        width: 50%;
+    }
+
+    .col-lg-3 {
+        width: 50%;
+    }
+
+    .floating-card {
+        width: 120px;
+        height: 120px;
+    }
+
+    .floating-card h3 {
+        font-size: 1.5rem;
+    }
+
+    .skill-card, .project-card, .service-card {
+        padding: 2.5rem;
+    }
+
+    .projects-controls {
+        flex-direction: column;
+    }
+
+    .projects-controls .col-md-6 {
+        width: 100%;
+    }
+
+    .timeline-item {
+        flex: 0 0 calc(50% - 1rem);
+    }
+}
+
+/* Large Devices / Desktops (1024px - 1439px) */
+@media (min-width: 1024px) and (max-width: 1439px) {
+    .container {
+        max-width: 1000px;
+    }
+
+    .col-lg-4 {
+        width: calc(33.333% - 1rem);
+    }
+
+    .col-lg-3 {
+        width: calc(25% - 0.75rem);
+    }
+
+    .floating-card {
+        width: 130px;
+        height: 130px;
+    }
+
+    .timeline-item {
+        flex: 0 0 calc(50% - 1rem);
+    }
+}
+
+/* Extra Large Devices (1440px and above) */
+@media (min-width: 1440px) {
+    .container {
+        max-width: 1300px;
+    }
+
+    h1 { font-size: 4rem; }
+    h2 { font-size: 2.8rem; }
+
+    .hero-title {
+        font-size: 4rem;
+    }
+
+    .floating-card {
+        width: 150px;
+        height: 150px;
+    }
+
+    .floating-card h3 {
+        font-size: 1.8rem;
+    }
+}
+
+/* Landscape Mode Adjustments */
+@media (max-height: 700px) {
+    .hero {
+        min-height: auto;
+    }
+
+    .scroll-indicator {
+        display: none;
+    }
+
+    .navbar-custom {
+        padding: 0.5rem 0;
+    }
+}
+
+/* Touch Device Adjustments */
+@media (hover: none) and (pointer: coarse) {
+    .btn:active {
+        transform: translateY(-2px);
+    }
+
+    .btn-primary:active {
+        background: transparent;
+        color: var(--primary-color);
+    }
+
+    .social-icon {
+        transform: scale(1);
+    }
+
+    .social-icon:active {
+        transform: scale(0.95);
+    }
+}
+
+/* Responsive Grid System */
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    margin: -0.75rem;
+}
+
+.col {
+    padding: 0.75rem;
+}
+
+@media (max-width: 767px) {
+    .col-1 { width: calc(100% / 12); }
+    .col-2 { width: calc(100% * 2 / 12); }
+    .col-3 { width: calc(100% * 3 / 12); }
+    .col-4 { width: calc(100% * 4 / 12); }
+    .col-5 { width: calc(100% * 5 / 12); }
+    .col-6 { width: 50%; }
+    .col-7 { width: calc(100% * 7 / 12); }
+    .col-8 { width: calc(100% * 8 / 12); }
+    .col-9 { width: 75%; }
+    .col-10 { width: calc(100% * 10 / 12); }
+    .col-11 { width: calc(100% * 11 / 12); }
+    .col-12 { width: 100%; }
+
+    .col-md-6 { width: 100%; }
+    .col-md-12 { width: 100%; }
+}
+
+@media (min-width: 768px) {
+    .col-md-1 { width: calc(100% / 12); }
+    .col-md-2 { width: calc(100% * 2 / 12); }
+    .col-md-3 { width: 25%; }
+    .col-md-4 { width: calc(100% * 4 / 12); }
+    .col-md-5 { width: calc(100% * 5 / 12); }
+    .col-md-6 { width: 50%; }
+    .col-md-7 { width: calc(100% * 7 / 12); }
+    .col-md-8 { width: calc(100% * 8 / 12); }
+    .col-md-9 { width: 75%; }
+    .col-md-10 { width: calc(100% * 10 / 12); }
+    .col-md-11 { width: calc(100% * 11 / 12); }
+    .col-md-12 { width: 100%; }
+
+    .col-lg-3 { width: 25%; }
+    .col-lg-4 { width: calc(100% * 4 / 12); }
+    .col-lg-5 { width: calc(100% * 5 / 12); }
+    .col-lg-6 { width: 50%; }
+    .col-lg-7 { width: calc(100% * 7 / 12); }
+    .col-lg-8 { width: calc(100% * 8 / 12); }
+}
+
+/* Order Classes */
+.order-1 { order: 1; }
+.order-2 { order: 2; }
+.order-lg-1 { order: 1; }
+.order-lg-2 { order: 2; }
+
+@media (max-width: 991px) {
+    .order-lg-1 { order: initial; }
+    .order-lg-2 { order: initial; }
+}
+
+/* Responsive Text Alignment */
+@media (max-width: 767px) {
+    .text-md-end {
+        text-align: left;
+    }
+}
+
+@media (min-width: 768px) {
+    .text-md-end {
+        text-align: right;
+    }
+}
+
+/* Responsive Padding Utilities */
+@media (max-width: 767px) {
+    .p-lg-5 {
+        padding: 1.5rem !important;
+    }
+
+    .py-lg-5 {
+        padding: 1.5rem 0 !important;
+    }
+}
+
+@media (min-width: 768px) {
+    .p-lg-5 {
+        padding: 3rem !important;
+    }
+
+    .py-lg-5 {
+        padding: 3rem 0 !important;
+    }
+}
+
+/* Responsive Display */
+@media (max-width: 767px) {
+    .d-md-none {
+        display: none !important;
+    }
+}
+
+@media (min-width: 768px) {
+    .d-md-block {
+        display: block !important;
+    }
+}
